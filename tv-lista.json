@@ -1,7 +1,7 @@
 {
   "app": "tv",
   "version": 2,
-  "uppdaterad": "2026-12-01T18:59:51.644Z",
+  "uppdaterad": "2026-12-01T19:00:28.882Z",
   "items": [
     {
       "id": "OL15414340W",
@@ -320,7 +320,10 @@
       "year": "2025",
       "added": "2026-11-13",
       "addedAt": 1794590590287,
-      "seen": false
+      "seen": true,
+      "seenDate": "2026-12-01",
+      "seenAt": 1796151626904,
+      "updatedAt": 1796151626904
     },
     {
       "id": 1477836,
